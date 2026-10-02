@@ -1,24 +1,27 @@
 <h1 align="center">Hi 👋, I'm PV SRINIVAS</h1>
 
 <h3 align="center">
-Cloud Security Enthusiast ☁️ | Cybersecurity Learner 🔐 | Azure • AWS • GCP | Generative AI
+Backend Developer | Cloud Engineer | Full-Stack Developer
 </h3>
 
 <p align="center">
-Passionate about building secure cloud infrastructure, exploring cybersecurity, and creating hands-on cloud security projects.
+ECE undergraduate passionate about building backend systems, cloud-based applications,
+AI-powered platforms, and secure digital solutions.
 </p>
 
 ---
 
 ## 🚀 About Me
 
-- 🎓 Electronics & Communication Engineering Student
-- ☁️ Learning **Microsoft Azure, AWS & Google Cloud**
-- 🔐 Interested in **Cloud Security, Cybersecurity & Linux**
-- 🤖 Exploring **Generative AI**
-- 🛠️ Building hands-on cloud security projects
-- 🌱 Currently learning **Terraform, Docker & DevSecOps**
-- 🎯 Goal: Become a **Cloud Security Engineer**
+- 🎓 Electronics & Communication Engineering undergraduate
+- 💻 Interested in **Backend Development, Cloud Engineering & Full-Stack Development**
+- ⚙️ Building applications using **Next.js, React, Node.js, Python & FastAPI**
+- ☁️ Working with **AWS, Supabase, PostgreSQL & Vercel**
+- 🔐 Interested in **Authentication, Application Security & Cloud Security**
+- 🤖 Exploring **AI/NLP applications and personalized recommendation systems**
+- 🛠️ Learning **Docker, Terraform, Linux & DevOps**
+- 🌱 Currently improving my skills in **Backend Architecture, REST APIs & Cloud Deployment**
+- 🎯 Goal: Become a **Backend / Cloud Engineer**
 
 ---
 
@@ -46,16 +49,52 @@ Passionate about building secure cloud infrastructure, exploring cybersecurity, 
 
 <p align="left">
 
-<a href="https://azure.microsoft.com">
-<img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" width="45" height="45"/>
+<a href="https://nextjs.org/">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" width="45" height="45"/>
 </a>
 
-<a href="https://aws.amazon.com">
+<a href="https://react.dev/">
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="45" height="45"/>
+</a>
+
+<a href="https://nodejs.org/">
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" width="45" height="45"/>
+</a>
+
+<a href="https://www.python.org/">
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="45" height="45"/>
+</a>
+
+<a href="https://fastapi.tiangolo.com/">
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" width="45" height="45"/>
+</a>
+
+<a href="https://www.typescriptlang.org/">
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="45" height="45"/>
+</a>
+
+<a href="https://www.postgresql.org/">
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" width="45" height="45"/>
+</a>
+
+<a href="https://supabase.com/">
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/supabase/supabase-original.svg" width="45" height="45"/>
+</a>
+
+<a href="https://aws.amazon.com/">
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="45" height="45"/>
 </a>
 
-<a href="https://cloud.google.com">
-<img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" width="45" height="45"/>
+<a href="https://vercel.com/">
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vercel/vercel-original.svg" width="45" height="45"/>
+</a>
+
+<a href="https://www.docker.com/">
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" width="45" height="45"/>
+</a>
+
+<a href="https://www.terraform.io/">
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/terraform/terraform-original.svg" width="45" height="45"/>
 </a>
 
 <a href="https://www.linux.org/">
@@ -70,46 +109,74 @@ Passionate about building secure cloud infrastructure, exploring cybersecurity, 
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="45" height="45"/>
 </a>
 
-<a href="https://www.python.org/">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="45" height="45"/>
-</a>
-
-<a href="https://www.docker.com/">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" width="45" height="45"/>
-</a>
-
-<a href="https://www.terraform.io/">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/terraform/terraform-original.svg" width="45" height="45"/>
-</a>
-
-<a href="https://code.visualstudio.com/">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" width="45" height="45"/>
-</a>
-
 </p>
 
 ---
 
-## 📌 Current Focus
+## 💻 Technical Interests
 
-- ☁️ Azure Cloud Security
-- 🔐 Cybersecurity Fundamentals
-- 🐧 Linux Administration
-- 🏗️ Infrastructure as Code (Terraform)
+- 🔹 Backend Development
+- 🔹 REST API Development
+- 🔹 Full-Stack Applications
+- 🔹 Cloud Computing
+- 🔹 Database Systems
+- 🔹 Authentication & Security
+- 🔹 AI/NLP Applications
+- 🔹 DevOps & Infrastructure as Code
+
+---
+
+## 🚀 Featured Projects
+
+### 🚌 Salaha AI – Travel Booking & Recommendation Platform
+
+Full-stack travel booking platform with AI-powered trip planning and personalized recommendations.
+
+**Tech:** Next.js • React • TypeScript • FastAPI • Python • Supabase • PostgreSQL • REST APIs
+
+---
+
+### 🛡️ ChatGuard AI – Real-Time Chat Moderation
+
+AI/NLP-powered moderation system designed to detect spam, scams, suspicious links, toxic content, and promotional abuse in high-volume live chats.
+
+**Tech:** AI/NLP • Backend APIs • Real-Time Moderation • Human-in-the-Loop
+
+---
+
+### 🗳️ College Election System – Digital Voting Platform
+
+Digital voting platform for college elections with authentication, role-based access, one-vote enforcement, anonymous ballot handling, and cryptographic audit logging.
+
+**Tech:** React • TypeScript • Firebase • Firestore • Cloud Functions • SHA-256
+
+---
+
+## ☁️ Current Focus
+
+- ☁️ AWS & Cloud Engineering
+- 💻 Backend Development
+- 🔗 REST APIs
+- 🗄️ PostgreSQL & Database Systems
+- 🔐 Authentication & Application Security
+- 🐧 Linux
 - 🐳 Docker
-- 🤖 Generative AI
-- 🚩 CTF Challenges
+- 🏗️ Terraform
+- ⚙️ DevOps & Cloud Deployment
+- 🤖 AI/NLP Applications
 
 ---
 
-## ⭐ Featured Projects
+## 📚 Currently Learning
 
-- Azure Secure Linux VM
-- Cloud Security Labs
-- Linux Administration
-- Cloud Networking
-- Terraform Labs
+- Backend Architecture
+- Cloud Infrastructure
+- DevOps
+- Infrastructure as Code
+- System Design Fundamentals
+- Secure Application Development
+- AI-powered Applications
 
 ---
 
-> **"Learning, Building, and Securing Cloud Infrastructure."** ☁️🔐
+> **"Learning. Building. Deploying. Improving."** 🚀
