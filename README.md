@@ -1,182 +1,103 @@
 <h1 align="center">Hi 👋, I'm PV SRINIVAS</h1>
 
-<h3 align="center">
-Backend Developer | Cloud Engineer | Full-Stack Developer
-</h3>
+<h3 align="center">Full-Stack and AI Systems Engineer</h3>
 
-<p align="center">
-ECE undergraduate passionate about building backend systems, cloud-based applications,
-AI-powered platforms, and secure digital solutions.
-</p>
+<p align="center">Experienced in building production web applications, scalable REST APIs, and AI-integrated platforms</p>
 
 ---
 
-## 🚀 About Me
+## 👨‍💻 About Me
 
-- 🎓 Electronics & Communication Engineering undergraduate
-- 💻 Interested in **Backend Development, Cloud Engineering & Full-Stack Development**
-- ⚙️ Building applications using **Next.js, React, Node.js, Python & FastAPI**
-- ☁️ Working with **AWS, Supabase, PostgreSQL & Vercel**
-- 🔐 Interested in **Authentication, Application Security & Cloud Security**
-- 🤖 Exploring **AI/NLP applications and personalized recommendation systems**
-- 🛠️ Learning **Docker, Terraform, Linux & DevOps**
-- 🌱 Currently improving my skills in **Backend Architecture, REST APIs & Cloud Deployment**
-- 🎯 Goal: Become a **Backend / Cloud Engineer**
+- 🎓 Bachelor of Engineering in Electronics and Communication Engineering in Electronics and Communication Engineering at **Alva's Institute of Engineering & Technology** (2027)
+- 🚀 Objective: To secure a challenging and rewarding role as a Software Engineer where I can apply my skills and knowledge to contribute to innovative projects
 
 ---
 
-## 🌐 Portfolio
+## 🌐 Connect With Me
 
-📝 **Portfolio:** https://pvsrinivas.is-a.dev/
-
-📄 **Resume & Projects:** https://pvsrinivas.is-a.dev/
-
-📫 **Email:** **pvsrinivas758@gmail.com**
-
----
-
-## 🌍 Connect with Me
-
-<p align="left">
-<a href="https://linkedin.com/in/pvsrinivas" target="_blank">
-<img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" height="30" width="40"/>
-</a>
-</p>
+- Portfolio: https://pvsrinivas.is-a.dev/
+- LinkedIn: https://www.linkedin.com/in/pvsrinivas/
+- Email: pvsrinivas758@gmail.com
 
 ---
 
 ## 🛠️ Languages & Tools
 
 <p align="left">
-
-<a href="https://nextjs.org/">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" width="45" height="45"/>
-</a>
-
-<a href="https://react.dev/">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="45" height="45"/>
-</a>
-
-<a href="https://nodejs.org/">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" width="45" height="45"/>
-</a>
-
-<a href="https://www.python.org/">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="45" height="45"/>
-</a>
-
-<a href="https://fastapi.tiangolo.com/">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" width="45" height="45"/>
-</a>
-
-<a href="https://www.typescriptlang.org/">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="45" height="45"/>
-</a>
-
-<a href="https://www.postgresql.org/">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" width="45" height="45"/>
-</a>
-
-<a href="https://supabase.com/">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/supabase/supabase-original.svg" width="45" height="45"/>
-</a>
-
-<a href="https://aws.amazon.com/">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="45" height="45"/>
-</a>
-
-<a href="https://vercel.com/">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vercel/vercel-original.svg" width="45" height="45"/>
-</a>
-
-<a href="https://www.docker.com/">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" width="45" height="45"/>
-</a>
-
-<a href="https://www.terraform.io/">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/terraform/terraform-original.svg" width="45" height="45"/>
-</a>
-
-<a href="https://www.linux.org/">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="45" height="45"/>
-</a>
-
-<a href="https://git-scm.com/">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="45" height="45"/>
-</a>
-
-<a href="https://github.com/">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="45" height="45"/>
-</a>
-
+  <a href="https://react.dev/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" alt="React" width="40" height="40"/></a>
+  <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" alt="TypeScript" width="40" height="40"/></a>
+  <a href="https://nodejs.org/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" alt="Node.js" width="40" height="40"/></a>
+  <a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python" width="40" height="40"/></a>
+  <a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="Git" width="40" height="40"/></a>
 </p>
 
----
-
-## 💻 Technical Interests
-
-- 🔹 Backend Development
-- 🔹 REST API Development
-- 🔹 Full-Stack Applications
-- 🔹 Cloud Computing
-- 🔹 Database Systems
-- 🔹 Authentication & Security
-- 🔹 AI/NLP Applications
-- 🔹 DevOps & Infrastructure as Code
+- **Languages:** Python, Java, Go
+- **Frameworks:** FastAPI, Next.js, React, Flask, Node.js
+- **Backend:** FastAPI, Flask, Node.js, REST APIs, Authentication & Authorization
+- **Frontend:** HTML5, CSS3, Tailwind CSS
+- **Databases:** PostgreSQL, MySQL, MongoDB, Supabase, Firebase Firestore
+- **Cloud:** AWS, Google Cloud
+- **DevOps:** Git, GitHub, Linux, VS Code, PyCharm
+- **Other Tools:** LLM/RAG systems, AI Agents, Hybrid Search, Vector Databases, Prompt Engineering
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🚌 Salaha AI – Travel Booking & Recommendation Platform
+### Campustry
 
-Full-stack travel booking platform with AI-powered trip planning and personalized recommendations.
+Indian Student Ecosystem & Career Platform
 
-**Tech:** Next.js • React • TypeScript • FastAPI • Python • Supabase • PostgreSQL • REST APIs
+**Tech:** Next.js, React, TypeScript, Supabase, Cloudflare
 
----
-
-### 🛡️ ChatGuard AI – Real-Time Chat Moderation
-
-AI/NLP-powered moderation system designed to detect spam, scams, suspicious links, toxic content, and promotional abuse in high-volume live chats.
-
-**Tech:** AI/NLP • Backend APIs • Real-Time Moderation • Human-in-the-Loop
+[Live Demo](https://campustry.in/)
 
 ---
 
-### 🗳️ College Election System – Digital Voting Platform
+### Salaha AI
 
-Digital voting platform for college elections with authentication, role-based access, one-vote enforcement, anonymous ballot handling, and cryptographic audit logging.
+AI-Powered Travel Platform
 
-**Tech:** React • TypeScript • Firebase • Firestore • Cloud Functions • SHA-256
+**Tech:** Python, FastAPI, Next.js, React, TypeScript, Supabase, PostgreSQL
 
----
-
-## ☁️ Current Focus
-
-- ☁️ AWS & Cloud Engineering
-- 💻 Backend Development
-- 🔗 REST APIs
-- 🗄️ PostgreSQL & Database Systems
-- 🔐 Authentication & Application Security
-- 🐧 Linux
-- 🐳 Docker
-- 🏗️ Terraform
-- ⚙️ DevOps & Cloud Deployment
-- 🤖 AI/NLP Applications
+[Live Demo](https://salaha-ai.vercel.app/)
 
 ---
 
-## 📚 Currently Learning
+### TrustLens AI
 
-- Backend Architecture
-- Cloud Infrastructure
-- DevOps
-- Infrastructure as Code
-- System Design Fundamentals
-- Secure Application Development
-- AI-powered Applications
+AI-Powered Risk Assessment Platform
+
+**Tech:** Python, FastAPI, Next.js, React, Tailwind CSS
 
 ---
 
-> **"Learning. Building. Deploying. Improving."** 🚀
+## 💼 Experience & Internships
+
+- **SEO Intern** — Rajasthan Tour Packages (Jul 2026 - Sep 2026)
+Conducted keyword research, competitor analysis, and SEO-focused blog and article writing
+
+---
+
+## 🏅 Certifications
+
+- Java Programming: Solving Problems with Software — Coursera
+- Security with AWS: Identity and Access Management (IAM) — Coursera (AWS)
+- Introduction to Security Principles in Cloud Computing — Google Cloud
+- Cloud Managed Networking 101 with Cisco Meraki — Cisco Networking Academy
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=pv-srinivas1&show_icons=true&theme=default" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pv-srinivas1&layout=compact&theme=default" height="165"/>
+</p>
+
+---
+
+<p align="center">
+  <strong>Polished by Campustry.in</strong><br/>
+  <sub>Profile README generated and published using Campustry.in — https://campustry.in</sub>
+</p>
