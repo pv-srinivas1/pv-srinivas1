@@ -1,74 +1,182 @@
-<h1 align="center">Hi, I'm PV SRINIVAS</h1>
+<h1 align="center">Hi 👋, I'm PV SRINIVAS</h1>
 
-<h3 align="center">Backend developer</h3>
+<h3 align="center">
+Backend Developer | Cloud Engineer | Full-Stack Developer
+</h3>
 
-<p align="center">https://www.linkedin.com/in/pvsrinivashttps://www.linkedin.com/in/pvsrinivas</p>
-
----
-
-## About Me
-
-- 🎓 B E in Ece at **Alvas institute of engineering and** (2027)
-- 💼 Currently: **B. E ELECTRONIC COMMUNICATION**
-- 🚀 Objective: NPCI
-- 💻 Professional Interests: **Digital technology**
-- ⚙️ Current Focus: **Npci**
-- 🎯 Career Goal: **NPCI**
-
----
-
-## Portfolio & Connect
-
-- Portfolio: https://www.linkedin.com/in/pvsrinivas
-- Website: http://192.168.10.1:8090/httpclient.html
-- Email: **srinivaspv678@gmail.com**
-- LinkedIn: https://www.linkedin.com/in/pvsrinivas
-
----
-
-## Languages & Tools
-
-<p align="left">
-<a href="https://react.dev/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" alt="React" width="40" height="40"/></a>
-<a href="https://nextjs.org/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" alt="Next.js" width="40" height="40"/></a>
-<a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" alt="TypeScript" width="40" height="40"/></a>
-<a href="https://developer.mozilla.org/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" height="40"/></a>
-<a href="https://nodejs.org/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" alt="Node.js" width="40" height="40"/></a>
-<a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python" width="40" height="40"/></a>
-<a href="https://fastapi.tiangolo.com/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" alt="FastAPI" width="40" height="40"/></a>
-<a href="https://www.java.com/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" alt="Java" width="40" height="40"/></a>
-<a href="https://www.postgresql.org/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="40" height="40"/></a>
-<a href="https://supabase.com/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/supabase/supabase-original.svg" alt="Supabase" width="40" height="40"/></a>
-<a href="https://aws.amazon.com/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" alt="AWS" width="40" height="40"/></a>
-<a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" alt="Docker" width="40" height="40"/></a>
-<a href="https://www.terraform.io/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/terraform/terraform-original.svg" alt="Terraform" width="40" height="40"/></a>
-<a href="https://www.linux.org/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" alt="Linux" width="40" height="40"/></a>
-<a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="Git" width="40" height="40"/></a>
+<p align="center">
+ECE undergraduate passionate about building backend systems, cloud-based applications,
+AI-powered platforms, and secure digital solutions.
 </p>
 
-- **Languages:** All python java
-- **Frameworks:** JAVA
-- **Backend:** Backed developer
-- **Frontend:** Front technology
-- **Databases:** Databas
-- **Cloud:** Cloud technology
-- **DevOps:** Developer
-- **Other Tools:** Technology
+---
+
+## 🚀 About Me
+
+- 🎓 Electronics & Communication Engineering undergraduate
+- 💻 Interested in **Backend Development, Cloud Engineering & Full-Stack Development**
+- ⚙️ Building applications using **Next.js, React, Node.js, Python & FastAPI**
+- ☁️ Working with **AWS, Supabase, PostgreSQL & Vercel**
+- 🔐 Interested in **Authentication, Application Security & Cloud Security**
+- 🤖 Exploring **AI/NLP applications and personalized recommendation systems**
+- 🛠️ Learning **Docker, Terraform, Linux & DevOps**
+- 🌱 Currently improving my skills in **Backend Architecture, REST APIs & Cloud Deployment**
+- 🎯 Goal: Become a **Backend / Cloud Engineer**
 
 ---
 
-## GitHub Activity
+## 🌐 Portfolio
 
-![pv-srinivas1's GitHub Stats](https://github-readme-stats.vercel.app/api?username=pv-srinivas1&show_icons=true&theme=default)
+📝 **Portfolio:** https://pvsrinivas.is-a.dev/
+
+📄 **Resume & Projects:** https://pvsrinivas.is-a.dev/
+
+📫 **Email:** **pvsrinivas758@gmail.com**
 
 ---
 
-<div align="center">
+## 🌍 Connect with Me
 
-**Polished by Campustry.in**
+<p align="left">
+<a href="https://linkedin.com/in/pvsrinivas" target="_blank">
+<img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" height="30" width="40"/>
+</a>
+</p>
 
-*Profile README generated and published using Campustry.in.*
+---
 
-https://campustry.in
+## 🛠️ Languages & Tools
 
-</div>
+<p align="left">
+
+<a href="https://nextjs.org/">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" width="45" height="45"/>
+</a>
+
+<a href="https://react.dev/">
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="45" height="45"/>
+</a>
+
+<a href="https://nodejs.org/">
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" width="45" height="45"/>
+</a>
+
+<a href="https://www.python.org/">
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="45" height="45"/>
+</a>
+
+<a href="https://fastapi.tiangolo.com/">
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" width="45" height="45"/>
+</a>
+
+<a href="https://www.typescriptlang.org/">
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="45" height="45"/>
+</a>
+
+<a href="https://www.postgresql.org/">
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" width="45" height="45"/>
+</a>
+
+<a href="https://supabase.com/">
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/supabase/supabase-original.svg" width="45" height="45"/>
+</a>
+
+<a href="https://aws.amazon.com/">
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="45" height="45"/>
+</a>
+
+<a href="https://vercel.com/">
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vercel/vercel-original.svg" width="45" height="45"/>
+</a>
+
+<a href="https://www.docker.com/">
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" width="45" height="45"/>
+</a>
+
+<a href="https://www.terraform.io/">
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/terraform/terraform-original.svg" width="45" height="45"/>
+</a>
+
+<a href="https://www.linux.org/">
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="45" height="45"/>
+</a>
+
+<a href="https://git-scm.com/">
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="45" height="45"/>
+</a>
+
+<a href="https://github.com/">
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="45" height="45"/>
+</a>
+
+</p>
+
+---
+
+## 💻 Technical Interests
+
+- 🔹 Backend Development
+- 🔹 REST API Development
+- 🔹 Full-Stack Applications
+- 🔹 Cloud Computing
+- 🔹 Database Systems
+- 🔹 Authentication & Security
+- 🔹 AI/NLP Applications
+- 🔹 DevOps & Infrastructure as Code
+
+---
+
+## 🚀 Featured Projects
+
+### 🚌 Salaha AI – Travel Booking & Recommendation Platform
+
+Full-stack travel booking platform with AI-powered trip planning and personalized recommendations.
+
+**Tech:** Next.js • React • TypeScript • FastAPI • Python • Supabase • PostgreSQL • REST APIs
+
+---
+
+### 🛡️ ChatGuard AI – Real-Time Chat Moderation
+
+AI/NLP-powered moderation system designed to detect spam, scams, suspicious links, toxic content, and promotional abuse in high-volume live chats.
+
+**Tech:** AI/NLP • Backend APIs • Real-Time Moderation • Human-in-the-Loop
+
+---
+
+### 🗳️ College Election System – Digital Voting Platform
+
+Digital voting platform for college elections with authentication, role-based access, one-vote enforcement, anonymous ballot handling, and cryptographic audit logging.
+
+**Tech:** React • TypeScript • Firebase • Firestore • Cloud Functions • SHA-256
+
+---
+
+## ☁️ Current Focus
+
+- ☁️ AWS & Cloud Engineering
+- 💻 Backend Development
+- 🔗 REST APIs
+- 🗄️ PostgreSQL & Database Systems
+- 🔐 Authentication & Application Security
+- 🐧 Linux
+- 🐳 Docker
+- 🏗️ Terraform
+- ⚙️ DevOps & Cloud Deployment
+- 🤖 AI/NLP Applications
+
+---
+
+## 📚 Currently Learning
+
+- Backend Architecture
+- Cloud Infrastructure
+- DevOps
+- Infrastructure as Code
+- System Design Fundamentals
+- Secure Application Development
+- AI-powered Applications
+
+---
+
+> **"Learning. Building. Deploying. Improving."** 🚀
