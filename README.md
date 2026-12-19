@@ -1,103 +1,16 @@
 <h1 align="center">Hi 👋, I'm PV SRINIVAS</h1>
+<h3 align="center">Cloud Architecture , Security | Generative AI | Cybersecurity |</h3>
 
-<h3 align="center">Full-Stack and AI Systems Engineer</h3>
+- 📝 I regularly write articles on [https://pv-srinivas.github.io/portfolio/](https://pv-srinivas.github.io/portfolio/)
 
-<p align="center">Experienced in building production web applications, scalable REST APIs, and AI-integrated platforms</p>
+- 📫 How to reach me **pvsrinivas758@gmail.com**
 
----
+- 📄 Know about my experiences [https://pv-srinivas.github.io/portfolio/](https://pv-srinivas.github.io/portfolio/)
 
-## 👨‍💻 About Me
-
-- 🎓 Bachelor of Engineering in Electronics and Communication Engineering in Electronics and Communication Engineering at **Alva's Institute of Engineering & Technology** (2027)
-- 🚀 Objective: To secure a challenging and rewarding role as a Software Engineer where I can apply my skills and knowledge to contribute to innovative projects
-
----
-
-## 🌐 Connect With Me
-
-- Portfolio: https://pvsrinivas.is-a.dev/
-- LinkedIn: https://www.linkedin.com/in/pvsrinivas/
-- Email: pvsrinivas758@gmail.com
-
----
-
-## 🛠️ Languages & Tools
-
+<h3 align="left">Connect with me:</h3>
 <p align="left">
-  <a href="https://react.dev/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" alt="React" width="40" height="40"/></a>
-  <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" alt="TypeScript" width="40" height="40"/></a>
-  <a href="https://nodejs.org/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" alt="Node.js" width="40" height="40"/></a>
-  <a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python" width="40" height="40"/></a>
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="Git" width="40" height="40"/></a>
+<a href="https://linkedin.com/in/pvsrinivas" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="pvsrinivas" height="30" width="40" /></a>
 </p>
 
-- **Languages:** Python, Java, Go
-- **Frameworks:** FastAPI, Next.js, React, Flask, Node.js
-- **Backend:** FastAPI, Flask, Node.js, REST APIs, Authentication & Authorization
-- **Frontend:** HTML5, CSS3, Tailwind CSS
-- **Databases:** PostgreSQL, MySQL, MongoDB, Supabase, Firebase Firestore
-- **Cloud:** AWS, Google Cloud
-- **DevOps:** Git, GitHub, Linux, VS Code, PyCharm
-- **Other Tools:** LLM/RAG systems, AI Agents, Hybrid Search, Vector Databases, Prompt Engineering
-
----
-
-## 🚀 Featured Projects
-
-### Campustry
-
-Indian Student Ecosystem & Career Platform
-
-**Tech:** Next.js, React, TypeScript, Supabase, Cloudflare
-
-[Live Demo](https://campustry.in/)
-
----
-
-### Salaha AI
-
-AI-Powered Travel Platform
-
-**Tech:** Python, FastAPI, Next.js, React, TypeScript, Supabase, PostgreSQL
-
-[Live Demo](https://salaha-ai.vercel.app/)
-
----
-
-### TrustLens AI
-
-AI-Powered Risk Assessment Platform
-
-**Tech:** Python, FastAPI, Next.js, React, Tailwind CSS
-
----
-
-## 💼 Experience & Internships
-
-- **SEO Intern** — Rajasthan Tour Packages (Jul 2026 - Sep 2026)
-Conducted keyword research, competitor analysis, and SEO-focused blog and article writing
-
----
-
-## 🏅 Certifications
-
-- Java Programming: Solving Problems with Software — Coursera
-- Security with AWS: Identity and Access Management (IAM) — Coursera (AWS)
-- Introduction to Security Principles in Cloud Computing — Google Cloud
-- Cloud Managed Networking 101 with Cisco Meraki — Cisco Networking Academy
-
----
-
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=pv-srinivas1&show_icons=true&theme=default" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pv-srinivas1&layout=compact&theme=default" height="165"/>
-</p>
-
----
-
-<p align="center">
-  <strong>Polished by Campustry.in</strong><br/>
-  <sub>Profile README generated and published using Campustry.in — https://campustry.in</sub>
-</p>
+<h3 align="left">Languages and Tools:</h3>
+<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.jenkins.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="40" height="40"/> </a> <a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> </p>
